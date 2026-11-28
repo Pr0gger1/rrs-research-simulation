@@ -1,0 +1,5 @@
+case,n,correct,accuracy
+valid,1000,1000,1.0
+price_error,1000,1000,1.0
+banned_claim,200,200,1.0
+over_length,200,200,1.0
