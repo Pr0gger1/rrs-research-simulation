@@ -43,11 +43,6 @@ python3 scripts/validate_v2.py      # проверка структуры и ч�
 | `results/drift.csv` | NDCG@10 по шагам после сдвига предпочтений |
 | `results/fairness.csv` | Gini и NDCG до/после ограничения экспозиции |
 | `results/validator.csv` | точность механического валидатора |
-| `figures/fig1_architecture_v2.png` | схема этапов (нарисована кодом) |
-| `figures/fig2_latency_v2.png` | эмпирическая CDF задержки при 200 events/s |
-| `figures/fig3_drift_v2.png` | восстановление NDCG после сдвига |
-| `Real-time_recommender_systems_Kraus_v2.docx` | пересобранная статья |
-| `Real-time_recommender_systems_Kraus_v2.pdf` | PDF-превью вёрстки (29 страниц) |
 
 ## Дизайн эксперимента
 
